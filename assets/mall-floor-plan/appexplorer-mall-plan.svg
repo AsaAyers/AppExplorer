@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1138" width="1100" height="1138" role="img" aria-label="AppExplorer Mall floor plan, sections carved by hallways">
+  <title>AppExplorer Mall — Floor Plan</title>
+  <style>
+    .plan-base { fill: #f6f1e6; }
+    .plaza { fill: #e2dbc9; stroke: #c9bfa8; stroke-width: 1.5; }
+    .plan-title { font-size: 30px; font-weight: 700; fill: #3a3226; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+    .plan-sub { font-size: 16px; fill: #8a7f6a; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+    .chev { stroke: #8a7f6a; stroke-width: 2.5; fill: none; opacity: .8; }
+    .store .shape, .shop .shape { cursor: pointer; transition: filter .12s; }
+    .store-code { font-size: 19px; font-weight: 700; fill: #ffffff; pointer-events: none; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+    .shop-num { font-size: 12px; font-weight: 600; fill: rgba(255,255,255,.92); pointer-events: none; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+    .expansion .shape { fill: #e3ddce; stroke: #a89d85; stroke-width: 2; stroke-dasharray: 8 6; cursor: pointer; }
+    .entrance-label { font-size: 17px; font-weight: 600; fill: #6d6350; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+    .kiosk-dot { fill: #b3552e; }
+    .legend-zone { font-size: 15px; font-weight: 700; letter-spacing: 1.5px; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+    .chip { transition: stroke .12s; }
+    .chip-letter { font-size: 10.5px; font-weight: 700; fill: #ffffff; pointer-events: none; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+    .item-name { font-size: 17px; fill: #3a3226; pointer-events: none; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+    .legend-item { cursor: pointer; }
+  #store-a1:hover .shape, :root:has(#leg-a1:hover) #store-a1 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-a1:hover) #leg-a1 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-a1:hover) #leg-a1 .item-name { font-weight: 700; }
+  #store-a2:hover .shape, :root:has(#leg-a2:hover) #store-a2 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-a2:hover) #leg-a2 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-a2:hover) #leg-a2 .item-name { font-weight: 700; }
+  #store-b1:hover .shape, :root:has(#leg-b1:hover) #store-b1 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-b1:hover) #leg-b1 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-b1:hover) #leg-b1 .item-name { font-weight: 700; }
+  #store-b2:hover .shape, :root:has(#leg-b2:hover) #store-b2 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-b2:hover) #leg-b2 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-b2:hover) #leg-b2 .item-name { font-weight: 700; }
+  #store-b3:hover .shape, :root:has(#leg-b3:hover) #store-b3 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-b3:hover) #leg-b3 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-b3:hover) #leg-b3 .item-name { font-weight: 700; }
+  #store-c1:hover .shape, :root:has(#leg-c1:hover) #store-c1 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-c1:hover) #leg-c1 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-c1:hover) #leg-c1 .item-name { font-weight: 700; }
+  #store-c2:hover .shape, :root:has(#leg-c2:hover) #store-c2 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-c2:hover) #leg-c2 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-c2:hover) #leg-c2 .item-name { font-weight: 700; }
+  #store-c3:hover .shape, :root:has(#leg-c3:hover) #store-c3 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-c3:hover) #leg-c3 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-c3:hover) #leg-c3 .item-name { font-weight: 700; }
+  #store-d1:hover .shape, :root:has(#leg-d1:hover) #store-d1 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-d1:hover) #leg-d1 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-d1:hover) #leg-d1 .item-name { font-weight: 700; }
+  #store-d2:hover .shape, :root:has(#leg-d2:hover) #store-d2 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-d2:hover) #leg-d2 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-d2:hover) #leg-d2 .item-name { font-weight: 700; }
+  #store-e1:hover .shape, :root:has(#leg-e1:hover) #store-e1 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-e1:hover) #leg-e1 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-e1:hover) #leg-e1 .item-name { font-weight: 700; }
+  #store-e2:hover .shape, :root:has(#leg-e2:hover) #store-e2 .shape { filter: brightness(.8); stroke: #3a3226; stroke-width: 3; }
+  :root:has(#store-e2:hover) #leg-e2 .chip { stroke: #3a3226; stroke-width: 2.5; }
+  :root:has(#store-e2:hover) #leg-e2 .item-name { font-weight: 700; }
+  </style>
+  <text class="plan-title" x="40" y="44">AppExplorer Mall</text>
+  <text class="plan-sub" x="40" y="72">Sections A–E, carved by hallways · stores numbered within their section</text>
+  <g transform="translate(0,88)">
+  <rect class="plan-base" x="0" y="0" width="1100" height="1050" rx="14"/>
+
+    <g id="store-a1" class="store" data-letter="A1" data-name="Graph Core">
+      <rect class="shape" fill="#2e9e92" x="54" y="54" width="180" height="110"/>
+      <text class="store-code" x="144" y="116" text-anchor="middle">A1</text>
+    </g>
+    <g id="store-a2" class="store" data-letter="A2" data-name="Map Documents">
+      <polygon class="shape" fill="#2e9e92" points="54,178 240,178 108,336 54,336"/>
+      <text class="store-code" x="134" y="264" text-anchor="middle">A2</text>
+    </g>
+    <g id="store-b1" class="store" data-letter="B1" data-name="Map Server">
+      <polygon class="shape" fill="#4f81ad" points="459,55 486,55 486,135 379,135"/>
+      <text class="store-code" x="442" y="102" text-anchor="middle">B1</text>
+    </g>
+    <g id="store-b2" class="store" data-letter="B2" data-name="Symbol Readers">
+      <polygon class="shape" fill="#4f81ad" points="365,149 486,149 486,245 269,245"/>
+      <text class="store-code" x="403" y="204" text-anchor="middle">B2</text>
+    </g>
+    <g id="store-b3" class="store" data-letter="B3" data-name="Editor Bridge">
+      <polygon class="shape" fill="#4f81ad" points="255,259 486,259 486,336 178,336"/>
+      <text class="store-code" x="360" y="305" text-anchor="middle">B3</text>
+    </g>
+    <g id="store-c1" class="store" data-letter="C1" data-name="Whiteboard Editor">
+      <rect class="shape" fill="#8bb15a" x="574" y="54" width="200" height="130"/>
+      <text class="store-code" x="674" y="124" text-anchor="middle">C1</text>
+    </g>
+    <g id="store-c2" class="store" data-letter="C2" data-name="Directory and Drill">
+      <rect class="shape" fill="#8bb15a" x="788" y="54" width="258" height="80"/>
+      <text class="store-code" x="917" y="100" text-anchor="middle">C2</text>
+    </g>
+    <g id="store-c3" class="store" data-letter="C3" data-name="Read-Only View">
+      <rect class="shape" fill="#8bb15a" x="788" y="148" width="130" height="130"/>
+      <text class="store-code" x="853" y="218" text-anchor="middle">C3</text>
+    </g>
+    <g id="store-c4" class="shop" data-letter="C4" data-name="Shop C4">
+      <rect class="shape" fill="#8bb15a" x="932" y="148" width="114" height="60"/>
+      <text class="shop-num" x="989" y="185" text-anchor="middle">C4</text>
+    </g>
+    <g id="store-c5" class="shop" data-letter="C5" data-name="Shop C5">
+      <rect class="shape" fill="#8bb15a" x="932" y="222" width="114" height="56"/>
+      <text class="shop-num" x="989" y="257" text-anchor="middle">C5</text>
+    </g>
+    <g id="store-c6" class="shop" data-letter="C6" data-name="Shop C6">
+      <rect class="shape" fill="#8bb15a" x="574" y="198" width="90" height="138"/>
+      <text class="shop-num" x="619" y="274" text-anchor="middle">C6</text>
+    </g>
+    <g id="store-c7" class="shop" data-letter="C7" data-name="Shop C7">
+      <rect class="shape" fill="#8bb15a" x="678" y="198" width="96" height="64"/>
+      <text class="shop-num" x="726" y="237" text-anchor="middle">C7</text>
+    </g>
+    <g id="store-c8" class="shop" data-letter="C8" data-name="Shop C8">
+      <circle class="shape" fill="#8bb15a" cx="726" cy="306" r="30"/>
+      <text class="shop-num" x="726" y="313" text-anchor="middle">C8</text>
+    </g>
+    <g id="store-c9" class="shop" data-letter="C9" data-name="Shop C9">
+      <rect class="shape" fill="#8bb15a" x="788" y="292" width="258" height="44"/>
+      <text class="shop-num" x="917" y="321" text-anchor="middle">C9</text>
+    </g>
+    <g id="store-d1" class="store" data-letter="D1" data-name="Tool Counter">
+      <rect class="shape" fill="#e07038" x="54" y="414" width="180" height="120"/>
+      <text class="store-code" x="144" y="481" text-anchor="middle">D1</text>
+    </g>
+    <g id="store-d2" class="store" data-letter="D2" data-name="Robot Desk">
+      <rect class="shape" fill="#e07038" x="248" y="414" width="238" height="90"/>
+      <text class="store-code" x="367" y="466" text-anchor="middle">D2</text>
+    </g>
+    <g id="store-d3" class="shop" data-letter="D3" data-name="Shop D3">
+      <rect class="shape" fill="#e07038" x="248" y="518" width="120" height="90"/>
+      <text class="shop-num" x="308" y="570" text-anchor="middle">D3</text>
+    </g>
+    <g id="store-d4" class="shop" data-letter="D4" data-name="Shop D4">
+      <rect class="shape" fill="#e07038" x="382" y="518" width="104" height="90"/>
+      <text class="shop-num" x="434" y="570" text-anchor="middle">D4</text>
+    </g>
+    <g id="store-d5" class="shop" data-letter="D5" data-name="Shop D5">
+      <rect class="shape" fill="#e07038" x="54" y="548" width="90" height="46"/>
+      <text class="shop-num" x="99" y="578" text-anchor="middle">D5</text>
+    </g>
+    <g id="store-d6" class="shop" data-letter="D6" data-name="Shop D6">
+      <rect class="shape" fill="#e07038" x="188" y="622" width="100" height="90"/>
+      <text class="shop-num" x="238" y="674" text-anchor="middle">D6</text>
+    </g>
+    <g id="store-d7" class="shop" data-letter="D7" data-name="Shop D7">
+      <rect class="shape" fill="#e07038" x="302" y="622" width="184" height="90"/>
+      <text class="shop-num" x="394" y="674" text-anchor="middle">D7</text>
+    </g>
+    <g id="store-d8" class="shop" data-letter="D8" data-name="Shop D8">
+      <polygon class="shape" fill="#e07038" points="244,776 486,776 486,866 334,866"/>
+      <text class="shop-num" x="395" y="828" text-anchor="middle">D8</text>
+    </g>
+    <g id="store-e1" class="store" data-letter="E1" data-name="Front Gate">
+      <rect class="shape" fill="#e8b83e" x="574" y="414" width="180" height="120"/>
+      <text class="store-code" x="664" y="481" text-anchor="middle">E1</text>
+    </g>
+    <g id="store-e2" class="store" data-letter="E2" data-name="Loading Dock">
+      <rect class="shape" fill="#e8b83e" x="768" y="414" width="140" height="120"/>
+      <text class="store-code" x="838" y="481" text-anchor="middle">E2</text>
+    </g>
+    <g id="store-e3" class="shop" data-letter="E3" data-name="Shop E3">
+      <polygon class="shape" fill="#e8b83e" points="922,414 1046,414 1046,452 960,494 922,494"/>
+      <text class="shop-num" x="975" y="462" text-anchor="middle">E3</text>
+    </g>
+    <g id="store-e4" class="shop" data-letter="E4" data-name="Shop E4">
+      <rect class="shape" fill="#e8b83e" x="574" y="548" width="140" height="120"/>
+      <text class="shop-num" x="644" y="615" text-anchor="middle">E4</text>
+    </g>
+    <g id="store-e5" class="shop" data-letter="E5" data-name="Shop E5">
+      <rect class="shape" fill="#e8b83e" x="728" y="548" width="120" height="100"/>
+      <text class="shop-num" x="788" y="605" text-anchor="middle">E5</text>
+    </g>
+    <g id="store-e6" class="shop" data-letter="E6" data-name="Shop E6">
+      <rect class="shape" fill="#e8b83e" x="574" y="682" width="120" height="120"/>
+      <text class="shop-num" x="634" y="749" text-anchor="middle">E6</text>
+    </g>
+    <g id="store-e7" class="shop" data-letter="E7" data-name="Shop E7">
+      <polygon class="shape" fill="#e8b83e" points="574,816 606,816 630,866 574,866"/>
+      <text class="shop-num" x="598" y="848" text-anchor="middle">E7</text>
+    </g>
+    <g id="store-e8" class="shop" data-letter="E8" data-name="Shop E8">
+      <polygon class="shape" fill="#e8b83e" points="728,662 828,662 740,752 728,752"/>
+      <text class="shop-num" x="770" y="714" text-anchor="middle">E8</text>
+    </g>
+
+    <g id="expansion-west" class="expansion" data-name="Vacant parcel">
+      <polygon class="shape" points="54,698 210,866 54,866"/>
+    </g>
+    <g id="expansion-east" class="expansion" data-name="Vacant parcel">
+      <polygon class="shape" points="752,866 1046,572 1046,866"/>
+    </g>
+
+  <!-- Hallway network: horizontal cross hall (y 350–400), main north–south hall (x 500–560),
+       and three 45° diagonal halls trimming the top-left, bottom-left and bottom-right corners. -->
+
+  <!-- Plaza at the main crossing -->
+  <circle class="plaza" cx="530" cy="375" r="20"/>
+
+  <path class="chev" d="M518,194 L530,206 L542,194 M518,180 L530,192 L542,180"/>
+  <path class="chev" d="M294,363 L306,375 L294,387 M308,363 L320,375 L308,387"/>
+  <path class="chev" d="M786,363 L774,375 L786,387 M772,363 L760,375 L772,387"/>
+  <path class="chev" d="M518,644 L530,656 L542,644 M518,630 L530,642 L542,630"/>
+
+  <!-- Main entrance with kiosk -->
+  <circle class="kiosk-dot" cx="428" cy="904" r="5"/>
+  <text class="entrance-label" x="443" y="909">MAIN ENTRANCE · KIOSK</text>
+
+  <!-- Legend: sections A–E -->
+    <text class="legend-zone" x="40" y="954" fill="#2e9e92">A · PLATFORM</text>
+    <g id="leg-a1" class="legend-item" data-target="store-a1" data-letter="A1" data-name="Graph Core">
+      <rect class="chip" x="40" y="966" width="34" height="19" rx="4" fill="#2e9e92"/>
+      <text class="chip-letter" x="57" y="980" text-anchor="middle">A1</text>
+      <text class="item-name" x="84" y="980">Graph Core</text>
+    </g>
+    <g id="leg-a2" class="legend-item" data-target="store-a2" data-letter="A2" data-name="Map Documents">
+      <rect class="chip" x="40" y="996" width="34" height="19" rx="4" fill="#2e9e92"/>
+      <text class="chip-letter" x="57" y="1010" text-anchor="middle">A2</text>
+      <text class="item-name" x="84" y="1010">Map Documents</text>
+    </g>
+    <text class="legend-zone" x="245" y="954" fill="#4f81ad">B · SERVICES</text>
+    <g id="leg-b1" class="legend-item" data-target="store-b1" data-letter="B1" data-name="Map Server">
+      <rect class="chip" x="245" y="966" width="34" height="19" rx="4" fill="#4f81ad"/>
+      <text class="chip-letter" x="262" y="980" text-anchor="middle">B1</text>
+      <text class="item-name" x="289" y="980">Map Server</text>
+    </g>
+    <g id="leg-b2" class="legend-item" data-target="store-b2" data-letter="B2" data-name="Symbol Readers">
+      <rect class="chip" x="245" y="996" width="34" height="19" rx="4" fill="#4f81ad"/>
+      <text class="chip-letter" x="262" y="1010" text-anchor="middle">B2</text>
+      <text class="item-name" x="289" y="1010">Symbol Readers</text>
+    </g>
+    <g id="leg-b3" class="legend-item" data-target="store-b3" data-letter="B3" data-name="Editor Bridge">
+      <rect class="chip" x="245" y="1026" width="34" height="19" rx="4" fill="#4f81ad"/>
+      <text class="chip-letter" x="262" y="1040" text-anchor="middle">B3</text>
+      <text class="item-name" x="289" y="1040">Editor Bridge</text>
+    </g>
+    <text class="legend-zone" x="450" y="954" fill="#8bb15a">C · INTERFACE</text>
+    <g id="leg-c1" class="legend-item" data-target="store-c1" data-letter="C1" data-name="Whiteboard Editor">
+      <rect class="chip" x="450" y="966" width="34" height="19" rx="4" fill="#8bb15a"/>
+      <text class="chip-letter" x="467" y="980" text-anchor="middle">C1</text>
+      <text class="item-name" x="494" y="980">Whiteboard Editor</text>
+    </g>
+    <g id="leg-c2" class="legend-item" data-target="store-c2" data-letter="C2" data-name="Directory &amp; Drill">
+      <rect class="chip" x="450" y="996" width="34" height="19" rx="4" fill="#8bb15a"/>
+      <text class="chip-letter" x="467" y="1010" text-anchor="middle">C2</text>
+      <text class="item-name" x="494" y="1010">Directory &amp; Drill</text>
+    </g>
+    <g id="leg-c3" class="legend-item" data-target="store-c3" data-letter="C3" data-name="Read-Only View">
+      <rect class="chip" x="450" y="1026" width="34" height="19" rx="4" fill="#8bb15a"/>
+      <text class="chip-letter" x="467" y="1040" text-anchor="middle">C3</text>
+      <text class="item-name" x="494" y="1040">Read-Only View</text>
+    </g>
+    <text class="legend-zone" x="670" y="954" fill="#e07038">D · TOOL WORKS</text>
+    <g id="leg-d1" class="legend-item" data-target="store-d1" data-letter="D1" data-name="Tool Counter">
+      <rect class="chip" x="670" y="966" width="34" height="19" rx="4" fill="#e07038"/>
+      <text class="chip-letter" x="687" y="980" text-anchor="middle">D1</text>
+      <text class="item-name" x="714" y="980">Tool Counter</text>
+    </g>
+    <g id="leg-d2" class="legend-item" data-target="store-d2" data-letter="D2" data-name="Robot Desk">
+      <rect class="chip" x="670" y="996" width="34" height="19" rx="4" fill="#e07038"/>
+      <text class="chip-letter" x="687" y="1010" text-anchor="middle">D2</text>
+      <text class="item-name" x="714" y="1010">Robot Desk</text>
+    </g>
+    <text class="legend-zone" x="860" y="954" fill="#e8b83e">E · OPERATIONS</text>
+    <g id="leg-e1" class="legend-item" data-target="store-e1" data-letter="E1" data-name="Front Gate">
+      <rect class="chip" x="860" y="966" width="34" height="19" rx="4" fill="#e8b83e"/>
+      <text class="chip-letter" x="877" y="980" text-anchor="middle">E1</text>
+      <text class="item-name" x="904" y="980">Front Gate</text>
+    </g>
+    <g id="leg-e2" class="legend-item" data-target="store-e2" data-letter="E2" data-name="Loading Dock">
+      <rect class="chip" x="860" y="996" width="34" height="19" rx="4" fill="#e8b83e"/>
+      <text class="chip-letter" x="877" y="1010" text-anchor="middle">E2</text>
+      <text class="item-name" x="904" y="1010">Loading Dock</text>
+    </g>
+  </g>
+</svg>
